@@ -1,0 +1,12 @@
+{
+  "name": "cert-flashcards",
+  "version": "1.0.0",
+  "description": "AZ-900 Azure Fundamentals Flashcard Study App",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}
